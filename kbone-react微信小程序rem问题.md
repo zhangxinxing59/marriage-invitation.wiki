@@ -9,6 +9,6 @@
 然后重新安装，启用，就好啦！！！我这边的操作是：
 
 ```js
-    yarn install
-    yarn mp
+yarn install
+yarn mp
 ```
